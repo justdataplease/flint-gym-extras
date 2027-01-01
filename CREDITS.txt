@@ -1,0 +1,23 @@
+Calisthenics at home
+
+Coaching scripts by Flint Gym. Speech generated offline with Kyutai Pocket TTS 4.0.1, normalized and converted to mono Opus for playback. The app includes English. These optional packs contain recorded speech only.
+
+Kyutai Pocket TTS
+https://github.com/kyutai-labs/pocket-tts
+https://huggingface.co/kyutai/pocket-tts-without-voice-cloning
+Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+
+English · Alba MacKenna (alba)
+French · Estelle (estelle)
+Spanish · Lola (lola)
+German · Jürgen (juergen)
+Italian · Giovanni (giovanni)
+Voice source information
+https://huggingface.co/kyutai/tts-voices
+
+Greek · Nikos (nikos)
+Pocket TTS Greek by Myned AI
+https://huggingface.co/myned-ai/pocket-tts-greek/tree/36607e4c41841942cae57369f3fa17f4ba620f86
+Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
