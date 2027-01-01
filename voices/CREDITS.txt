@@ -1,4 +1,4 @@
-Calisthenics at home
+Flint Gym recorded coaching
 
 Coaching scripts by Flint Gym. Speech generated offline with Kyutai Pocket TTS 4.0.1, normalized and converted to mono Opus for playback. The app includes English. These optional packs contain recorded speech only.
 
