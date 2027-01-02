@@ -6,11 +6,11 @@ Choose English, Greek, Spanish, French, German or Italian. Each voice is an opti
 
 Flint Gym offers the matching recordings when you start a coached workout or change the app language. If you choose **Continue without downloading**, the app can use an offline Android voice in the same language when one is installed. You can always train with captions.
 
-1. Open **Settings › Language and units** and choose your language.
+1. Open **Settings › Language and voice** and choose your language.
 2. Tap **Download** beside **Coach voice**. The app checks the download before using it.
-3. Tap **Coach voice** to listen to a sample or remove a download. Switching languages keeps previously installed voices on this phone.
+3. Tap **Coach voice** to listen to a sample or remove the voice. Switching languages keeps previously installed voices on this phone.
 
-For manual installation, save the file below for the same language. Tap **Coach voice** and choose **Install a voice from a file**. The size and SHA-256 digest must match the app’s index. Each file contains Ogg Opus speech.
+For manual installation, save the file below for the same language. Tap **Coach voice** and choose **Use a saved voice file**. The size and SHA-256 digest must match the app’s index. Each file contains Ogg Opus speech.
 
 ## Voice packs v3
 
